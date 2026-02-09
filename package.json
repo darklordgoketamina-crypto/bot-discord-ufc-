@@ -1,0 +1,16 @@
+{
+  "name": "bot-discord-ufc",
+  "version": "1.0.0",
+  "description": "Bot de Discord para publicar carteleras reales de UFC en un canal configurable",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy:commands": "node src/deploy-commands.js",
+    "check": "node --check src/index.js && node --check src/ufcService.js && node --check src/configStore.js && node --check src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.20.0",
+    "dotenv": "^16.6.1"
+  }
+}
